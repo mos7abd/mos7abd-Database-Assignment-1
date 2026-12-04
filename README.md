@@ -1,12 +1,13 @@
-# mos7abd-Database-Assignment-1
-Assignment repo for assignment/1-10 (Database Assignment 1)
+# mos7abd-Database-Assignment-3-Query-Change-Tune
 
+Assignment repository for Database Assignment 3 – Query, Change & Tune.
 
-**Name:** Mostafa Mohamed Abdellah  
-**Group:** 4
+## Assignment Overview
 
-## Submission Note
+This repository contains my submission for Database Assignment 3, covering SQL queries, data modification, query execution plans, performance tuning, auditing, archiving, and data synchronization using SQL Server.
 
-As discussed with you, I explained the circumstances that prevented me from submitting the assignment before the original deadline. You kindly allowed me to submit it this week and assured me that I would receive the full grade despite the deadline having passed.
+## Submission Structure
 
-Thank you for your understanding and consideration.
+- `submission/assignment/` – SQL scripts for the assignment tasks.
+- `submission/screenshots/` – Required screenshots for Tasks 6–9.
+- `submission/NOTES.md` – Written answers, explanations, and analysis required by the assignment.
